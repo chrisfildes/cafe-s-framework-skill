@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="CAFE(S) Framework Review: Review Your Agent Context For Clarity, Actionability, Fidelity, Efficiency And Security"></p>
+<p align="center"><img src="assets/banner.png" alt="Agent Context Review Skill: Review Your Agent Context For Clarity, Actionability, Fidelity, Efficiency And Security"></p>
 
 # CAFE(S) Context Review
 
